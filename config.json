@@ -25,42 +25,42 @@
         {
           "id": "NYANRUN_01",
           "name": "おはよう",
-          "url": "https://nyanrun.booth-messenger.com/ohayo.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/ohayo.bstamp?v=2"
         },
         {
           "id": "NYANRUN_02",
           "name": "承知しました",
-          "url": "https://nyanrun.booth-messenger.com/syoutishimasita.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/syoutishimasita.bstamp?v=2"
         },
         {
           "id": "NYANRUN_03",
           "name": "向かってます",
-          "url": "https://nyanrun.booth-messenger.com/mukatteimasu.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/mukatteimasu.bstamp?v=2"
         },
         {
           "id": "NYANRUN_04",
           "name": "遅れそうです",
-          "url": "https://nyanrun.booth-messenger.com/okuresoudesu.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/okuresoudesu.bstamp?v=2"
         },
         {
           "id": "NYANRUN_05",
           "name": "体調悪い",
-          "url": "https://nyanrun.booth-messenger.com/taichowaruidesu.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/taichowaruidesu.bstamp?v=2"
         },
         {
           "id": "NYANRUN_06",
           "name": "元気に回復",
-          "url": "https://nyanrun.booth-messenger.com/genkininarimasita.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/genkininarimasita.bstamp?v=2"
         },
         {
           "id": "NYANRUN_07",
           "name": "お疲れ様",
-          "url": "https://nyanrun.booth-messenger.com/otsukaresamadeshita.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/otsukaresamadeshita.bstamp?v=2"
         },
         {
           "id": "NYANRUN_08",
           "name": "おやすみ",
-          "url": "https://nyanrun.booth-messenger.com/oyasumi.bstamp?v=2"
+          "url": "https://stamps.booth-messenger.com/nyanrun/oyasumi.bstamp?v=2"
         }
       ]
     },
@@ -76,42 +76,42 @@
         {
           "id": "MOKAMARU_01",
           "name": "一息つこうよ",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_hitoiki.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_hitoiki.bstamp"
         },
         {
           "id": "MOKAMARU_02",
           "name": "休憩しない？",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_kyukei.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_kyukei.bstamp"
         },
         {
           "id": "MOKAMARU_03",
           "name": "ちょっといい？",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_chottoii.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_chottoii.bstamp"
         },
         {
           "id": "MOKAMARU_04",
           "name": "のんびりいこう",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_nonbiri.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_nonbiri.bstamp"
         },
         {
           "id": "MOKAMARU_05",
           "name": "作業中！",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_sagyo.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_sagyo.bstamp"
         },
         {
           "id": "MOKAMARU_06",
           "name": "ほっこり",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_hokkori.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_hokkori.bstamp"
         },
         {
           "id": "MOKAMARU_07",
           "name": "お話きくよ？",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_kikuyo.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_kikuyo.bstamp"
         },
         {
           "id": "MOKAMARU_08",
           "name": "今日もファイト！",
-          "url": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_fight.bstamp"
+          "url": "https://stamps.booth-messenger.com/mokamaru/mokamaru_fight.bstamp"
         }
       ]
     },
@@ -127,42 +127,42 @@
         {
           "id": "WAFU_01",
           "name": "富士山と桜",
-          "url": "https://wafu.booth-messenger.com/wafu_fuji_sakura.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_fuji_sakura.bstamp"
         },
         {
           "id": "WAFU_02",
           "name": "千本鳥居",
-          "url": "https://wafu.booth-messenger.com/wafu_torii.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_torii.bstamp"
         },
         {
           "id": "WAFU_03",
           "name": "竹林の小径",
-          "url": "https://wafu.booth-messenger.com/wafu_bamboo.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_bamboo.bstamp"
         },
         {
           "id": "WAFU_04",
           "name": "五重塔と紅葉",
-          "url": "https://wafu.booth-messenger.com/wafu_pagoda_autumn.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_pagoda_autumn.bstamp"
         },
         {
           "id": "WAFU_05",
           "name": "白川郷の雪景色",
-          "url": "https://wafu.booth-messenger.com/wafu_shirakawago_winter.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_shirakawago_winter.bstamp"
         },
         {
           "id": "WAFU_06",
           "name": "夏の縁側と風鈴",
-          "url": "https://wafu.booth-messenger.com/wafu_engawa_summer.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_engawa_summer.bstamp"
         },
         {
           "id": "WAFU_07",
           "name": "太鼓橋と錦鯉",
-          "url": "https://wafu.booth-messenger.com/wafu_garden_koi.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_garden_koi.bstamp"
         },
         {
           "id": "WAFU_08",
           "name": "月夜の城と夜桜",
-          "url": "https://wafu.booth-messenger.com/wafu_castle_moon.bstamp"
+          "url": "https://stamps.booth-messenger.com/wafu/wafu_castle_moon.bstamp"
         }
       ]
     }
@@ -171,42 +171,42 @@
     {
       "id": "NANOBANANA_OK",
       "label": "OK,おっけー",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_ok_1780203054912.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_ok_1780203054912.bstamp"
     },
     {
       "id": "NANOBANANA_THANKS",
       "label": "ありがとう",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_thanks_1780203068474.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_thanks_1780203068474.bstamp"
     },
     {
       "id": "NANOBANANA_SORRY",
       "label": "ごめんね,そーりー",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_sorry_1780203088167.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_sorry_1780203088167.bstamp"
     },
     {
       "id": "NANOBANANA_HELLO",
       "label": "ハロー,こんにちは",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_hello_1780203100878.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_hello_1780203100878.bstamp"
     },
     {
       "id": "NANOBANANA_BITS",
       "label": "ビットコイン,ビッツ",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_bits_1780206652678.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_bits_1780206652678.bstamp"
     },
     {
       "id": "NANOBANANA_OTSUKARESAMA",
       "label": "お疲れさま,お疲れ様,おつかれさま",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_otsukaresama_1780406874175.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_otsukaresama_1780406874175.bstamp"
     },
     {
       "id": "NANOBANANA_OHAYO",
       "label": "おはよう",
-      "imageUrl": "https://nanobanana.booth-messenger.com/nanobanana_ohayo_17815542153.bstamp"
+      "imageUrl": "https://stamps.booth-messenger.com/nanobanana/nanobanana_ohayo_17815542153.bstamp"
     },
     {
       "id": "NYANRUN_01",
       "label": "おはよう,挨拶",
-      "imageUrl": "https://nyanrun.booth-messenger.com/ohayo.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/ohayo.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -215,7 +215,7 @@
     {
       "id": "NYANRUN_02",
       "label": "承知しました,了解,OK",
-      "imageUrl": "https://nyanrun.booth-messenger.com/syoutishimasita.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/syoutishimasita.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -224,7 +224,7 @@
     {
       "id": "NYANRUN_03",
       "label": "向かってます,移動中",
-      "imageUrl": "https://nyanrun.booth-messenger.com/mukatteimasu.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/mukatteimasu.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -233,7 +233,7 @@
     {
       "id": "NYANRUN_04",
       "label": "遅れそうです,遅刻,ごめん",
-      "imageUrl": "https://nyanrun.booth-messenger.com/okuresoudesu.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/okuresoudesu.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -242,7 +242,7 @@
     {
       "id": "NYANRUN_05",
       "label": "体調悪い,具合悪い,風邪",
-      "imageUrl": "https://nyanrun.booth-messenger.com/taichowaruidesu.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/taichowaruidesu.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -251,7 +251,7 @@
     {
       "id": "NYANRUN_06",
       "label": "元気に回復,元気,治った",
-      "imageUrl": "https://nyanrun.booth-messenger.com/genkininarimasita.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/genkininarimasita.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -260,7 +260,7 @@
     {
       "id": "NYANRUN_07",
       "label": "お疲れ様,おつかれ",
-      "imageUrl": "https://nyanrun.booth-messenger.com/otsukaresamadeshita.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/otsukaresamadeshita.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -269,7 +269,7 @@
     {
       "id": "NYANRUN_08",
       "label": "おやすみ,zzz,睡眠",
-      "imageUrl": "https://nyanrun.booth-messenger.com/oyasumi.bstamp?v=2",
+      "imageUrl": "https://stamps.booth-messenger.com/nyanrun/oyasumi.bstamp?v=2",
       "isPremium": true,
       "packId": "pack_nyanrun_01",
       "category": "にゃんるんにゃんろん",
@@ -278,7 +278,7 @@
     {
       "id": "MOKAMARU_01",
       "label": "一息つこうよ,ひといき",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_hitoiki.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_hitoiki.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -287,7 +287,7 @@
     {
       "id": "MOKAMARU_02",
       "label": "休憩しない？,きゅうけい",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_kyukei.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_kyukei.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -296,7 +296,7 @@
     {
       "id": "MOKAMARU_03",
       "label": "ちょっといい？,確認",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_chottoii.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_chottoii.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -305,7 +305,7 @@
     {
       "id": "MOKAMARU_04",
       "label": "のんびりいこう,マイペース",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_nonbiri.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_nonbiri.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -314,7 +314,7 @@
     {
       "id": "MOKAMARU_05",
       "label": "作業中！,集中",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_sagyo.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_sagyo.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -323,7 +323,7 @@
     {
       "id": "MOKAMARU_06",
       "label": "ほっこり,癒やし",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_hokkori.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_hokkori.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -332,7 +332,7 @@
     {
       "id": "MOKAMARU_07",
       "label": "お話きくよ？,相談",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_kikuyo.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_kikuyo.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -341,7 +341,7 @@
     {
       "id": "MOKAMARU_08",
       "label": "今日もファイト！,応援",
-      "imageUrl": "https://pub-8b87502e52ee4647ada70b401e2bf162.r2.dev/mokamaru_fight.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/mokamaru/mokamaru_fight.bstamp",
       "isPremium": true,
       "packId": "pack_mokamaru_01",
       "category": "カフェわん モカまる",
@@ -350,7 +350,7 @@
     {
       "id": "WAFU_01",
       "label": "富士山と桜,富士山,桜,春",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_fuji_sakura.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_fuji_sakura.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -359,7 +359,7 @@
     {
       "id": "WAFU_02",
       "label": "千本鳥居,鳥居,神社,京都",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_torii.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_torii.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -368,7 +368,7 @@
     {
       "id": "WAFU_03",
       "label": "竹林の小径,竹林,嵐山,竹",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_bamboo.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_bamboo.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -377,7 +377,7 @@
     {
       "id": "WAFU_04",
       "label": "五重塔と紅葉,五重塔,紅葉,秋",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_pagoda_autumn.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_pagoda_autumn.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -386,7 +386,7 @@
     {
       "id": "WAFU_05",
       "label": "白川郷の雪景色,白川郷,雪,冬",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_shirakawago_winter.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_shirakawago_winter.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -395,7 +395,7 @@
     {
       "id": "WAFU_06",
       "label": "夏の縁側と風鈴,縁側,風鈴,夏",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_engawa_summer.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_engawa_summer.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -404,7 +404,7 @@
     {
       "id": "WAFU_07",
       "label": "太鼓橋と錦鯉,日本庭園,鯉,橋",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_garden_koi.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_garden_koi.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
@@ -413,7 +413,7 @@
     {
       "id": "WAFU_08",
       "label": "月夜の城と夜桜,城,満月,夜桜",
-      "imageUrl": "https://wafu.booth-messenger.com/wafu_castle_moon.bstamp",
+      "imageUrl": "https://stamps.booth-messenger.com/wafu/wafu_castle_moon.bstamp",
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
