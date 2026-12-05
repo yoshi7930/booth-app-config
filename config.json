@@ -165,6 +165,57 @@
           "url": "https://stamps.booth-messenger.com/wafu/wafu_castle_moon.bstamp"
         }
       ]
+    },
+    {
+      "packId": "pack_christmas_01",
+      "packName": "メリークリスマス (8個)",
+      "description": "🎄 サンタやトナカイ、ツリーにケーキなど聖夜を彩るかわいいクリスマススタンプパック（全8種）",
+      "price": 1.5,
+      "currency": "USD",
+      "icon": "fa-solid fa-gifts",
+      "color": "#dc2626",
+      "stamps": [
+        {
+          "id": "XMAS_01",
+          "name": "サンタクロース",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_santa.bstamp"
+        },
+        {
+          "id": "XMAS_02",
+          "name": "トナカイ",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_reindeer.bstamp"
+        },
+        {
+          "id": "XMAS_03",
+          "name": "サンタとトナカイ",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_santa_reindeer.bstamp"
+        },
+        {
+          "id": "XMAS_04",
+          "name": "クリスマスツリー",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_tree.bstamp"
+        },
+        {
+          "id": "XMAS_05",
+          "name": "プレゼント",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_present.bstamp"
+        },
+        {
+          "id": "XMAS_06",
+          "name": "クリスマスケーキ",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_cake.bstamp"
+        },
+        {
+          "id": "XMAS_07",
+          "name": "クリスマスリース",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_wreath.bstamp"
+        },
+        {
+          "id": "XMAS_08",
+          "name": "サンタくま",
+          "url": "https://stamps.booth-messenger.com/christmas/christmas_bear.bstamp"
+        }
+      ]
     }
   ],
   "stamps": [
@@ -417,6 +468,78 @@
       "isPremium": true,
       "packId": "pack_wafu_01",
       "category": "日本の和の風景",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_01",
+      "label": "サンタクロース,サンタ,メリークリスマス,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_santa.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_02",
+      "label": "トナカイ,赤鼻,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_reindeer.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_03",
+      "label": "サンタとトナカイ,メリークリスマス,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_santa_reindeer.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_04",
+      "label": "クリスマスツリー,ツリー,もみの木,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_tree.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_05",
+      "label": "プレゼント,ギフト,贈り物,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_present.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_06",
+      "label": "クリスマスケーキ,ケーキ,いちご,パーティー",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_cake.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_07",
+      "label": "クリスマスリース,リース,ベル,リボン",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_wreath.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
+      "price": "$1.50"
+    },
+    {
+      "id": "XMAS_08",
+      "label": "サンタくま,くま,テディベア,クリスマス",
+      "imageUrl": "https://stamps.booth-messenger.com/christmas/christmas_bear.bstamp",
+      "isPremium": true,
+      "packId": "pack_christmas_01",
+      "category": "メリークリスマス",
       "price": "$1.50"
     }
   ]
